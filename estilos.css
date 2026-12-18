@@ -1,0 +1,70 @@
+body{
+    border: 10px solid rgba(128, 0, 90, 0.5);
+    text-align: center;
+    font-size: 29px;;
+    background-color:royalblue;color: white;
+    font-family:Arial, sans-serif;
+    background: url(fondit.jpg);}
+h1{
+    color: black;}
+h2{
+    color: greenyellow;}
+h3{
+    color: salmon;}
+h4{
+    color: brown;}
+h1{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: brown;
+    border-style: solid;
+    border-width: 5px;}
+h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
+h4{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+h5{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+body{
+    font-family: 'Times New Roman', Times, serif;}
+a:hover{ 
+    color: white;}
+ol{
+    margin-left: 750px;
+    margin-right:750px;}
+ul{
+    margin-left:750px;
+    margin-right:750px;}
+ol{
+    line-height: 30px;}
+ul{
+    line-height: 30px;}
+h2{
+    line-height: 0px;}
+a{
+    text-decoration:none ;}
+a{
+    color:chartreuse;}
+a:hover{
+    cursor:default}
+table{
+    margin-left: 665px;
+    margin-right: 700px;
+}
+img{
+    border:10px solid rgba(255, 0, 255, 0.377);
+}
+hr{
+    border-width: 3px;
+    border-style: solid;
+    border-color: salmon;
+    width: 28.5%;
+}
+hr{
+    box-shadow: 0px 0px 10px black;
+}
+@font-face {
+    font-family:fuente de agua;
+    src: url();
+}
